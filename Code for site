@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About My TikTok | Relatable Content & Edits</title>
+    <style>
+        :root {
+            --bg-color: #0d0d13;
+            --card-bg: #1a1a24;
+            --accent-color: #fe2c55; /* TikTok Red */
+            --teal-color: #25f4ee;   /* TikTok Teal */
+            --text-color: #ffffff;
+            --text-muted: #a0a0b0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .profile-container {
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 450px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            border: 1px solid #2a2a3a;
+        }
+
+        .profile-pic {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-color);
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin: 10px 0 5px 0;
+            background: linear-gradient(to right, var(--accent-color), var(--teal-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .handle {
+            color: var(--teal-color);
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .bio {
+            color: var(--text-muted);
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            text-align: left;
+            border-bottom: 1px solid #2a2a3a;
+            padding-bottom: 5px;
+        }
+
+        .features {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 30px 0;
+            text-align: left;
+        }
+
+        .features li {
+            margin-bottom: 12px;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .features li::before {
+            content: "⚡";
+            margin-right: 10px;
+            color: var(--accent-color);
+        }
+
+        .btn-tiktok {
+            display: block;
+            background: linear-gradient(45deg, var(--accent-color), #ff007f);
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 15px rgba(254, 44, 85, 0.4);
+        }
+
+        .btn-tiktok:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(254, 44, 85, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <!-- Replace with your actual profile picture URL -->
+        <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-pic">
+        
+        <h1>Creative Content Creator</h1>
+        <!-- Replace with your actual TikTok Link -->
+        <a href="https://www.tiktok.com/@YOUR_HANDLE" class="handle" target="_blank">@your_handle</a>
+        
+        <p class="bio">
+            Hey! Welcome to my corner of the internet. I specialize in crafting high-energy video edits and serving up daily doses of highly relatable, laugh-out-loud humor. If you've ever thought, <em>"Wow, I thought I was the only one who did that,"</em> you're in the right place.
+        </p>
+
+        <div class="section-title">What I Do</div>
+        <ul class="features">
+            <li><strong>Smooth Edits:</strong> Hours spent getting the transitions and audio cuts just right.</li>
+            <li><strong>Relatable Humor:</strong> Comedy born from everyday awkward and funny moments.</li>
+            <li><strong>Authentic Vibes:</strong> No fake personas here—just genuine content to brighten your feed.</li>
+        </ul>
+
+        <a href="https://www.tiktok.com/@YOUR_HANDLE" class="btn-tiktok" target="_blank">Watch My Latest Videos</a>
+    </div>
+
+</body>
+</html>
